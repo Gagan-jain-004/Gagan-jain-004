@@ -33,7 +33,7 @@
 <a href="https://linkedin.com/in/gagan-jain-01abc" target="blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" height="30"/>
 </a>
-<a href="https://www.hackerrank.com/@gagan004" target="blank">
+<a href="https://www.hackerrank.com/profile/gagan004" target="blank">
   <img src="https://img.shields.io/badge/HackerRank-2EC866?logo=hackerrank&logoColor=white" height="30"/>
 </a>
 <a href="https://codeforces.com/profile/gagan.praveen004" target="blank">
